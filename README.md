@@ -377,10 +377,10 @@ Genera un documento con **únicamente el título de cada diapositiva y sus notas
 
 ```bash
 npm run notes                       # → slides-notes.pdf (A4)
-npm run notes -- cidico.md          # → cidico-notes.pdf (A4)
-npm run notes -- cidico.md --format deck   # una página 1280×720 por diapositiva
-npm run notes -- cidico.md --out /tmp/guion.pdf
-npm run pdf -- cidico.md --only-notes      # equivalente
+npm run notes -- tema1.md          # → tema1-notes.pdf (A4)
+npm run notes -- tema1.md --format deck   # una página 1280×720 por diapositiva
+npm run notes -- tema1.md --out /tmp/guion.pdf
+npm run pdf -- tema1.md --only-notes      # equivalente
 ```
 
 * `--format a4` (por defecto): documento A4 con los títulos como secciones y las notas como texto, en flujo continuo (para leer o imprimir el guion).
